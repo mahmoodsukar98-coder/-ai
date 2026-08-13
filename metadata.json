@@ -1,0 +1,6 @@
+{
+  "name": "نظام إدارة علاقات العملاء (Tourism CRM)",
+  "description": "نظام لإدارة جهات اتصال الشركات وتتبع التعاون في مجال السياحة والفنادق.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
